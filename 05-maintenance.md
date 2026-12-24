@@ -1,0 +1,27 @@
+# 5. Maintenance
+
+## Branches
+
+- Device repos: branch `lumora-24.2`.
+- Keep LineageOS history; merge upstream, do not copy files.
+
+## Commits
+
+- One change per commit.
+- Subject: `<device>: <what>`, e.g. `lavender: Update fingerprint HAL`.
+- Body: why, and what you tested.
+
+## Before every release
+
+- [ ] Clean build from a fresh `repo sync`
+- [ ] Boots after a clean flash and after an update (dirty flash)
+- [ ] SELinux enforcing, no new denials (`adb shell dmesg | grep avc`)
+- [ ] Calls, SMS, mobile data, Wi-Fi, Bluetooth, GPS
+- [ ] Camera, fingerprint, audio, sensors
+- [ ] Settings > About phone shows the right device details
+- [ ] Monthly security patch merged
+
+## Sources
+
+- Device, vendor and kernel repos public (GPL for the kernel).
+- `LUMORA_KERNEL_SOURCE` points to the kernel you ship.
