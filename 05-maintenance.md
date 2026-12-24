@@ -11,6 +11,11 @@
 - Subject: `<device>: <what>`, e.g. `lavender: Update fingerprint HAL`.
 - Body: why, and what you tested.
 
+## Changelog
+
+- One file per device: [`OTA/changelog/<codename>.md`](https://github.com/Lumora-Project/OTA/tree/main/changelog), newest release on top.
+- Send changes as a pull request to OTA.
+
 ## Before every release
 
 - [ ] Clean build from a fresh `repo sync`
