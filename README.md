@@ -8,4 +8,4 @@
 | [4. Official builds](04-official.md) | Certification and signing |
 | [5. Maintenance](05-maintenance.md) | Branches, releases, checklist |
 
-Base: Android 17, LineageOS 24, branch `lumora-24.2`.
+Base: Android 17 QPR2 (LineageOS 24), branch `17.2`.

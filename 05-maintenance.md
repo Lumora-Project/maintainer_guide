@@ -2,7 +2,7 @@
 
 ## Branches
 
-- Device repos: branch `lumora-24.2`.
+- Device repos: branch `17.2` (Android 17 QPR2).
 - Keep LineageOS history; merge upstream, do not copy files.
 
 ## Commits
