@@ -18,13 +18,24 @@ for k in releasekey platform shared media networkstack nfc bluetooth sdk_sandbox
 done
 ```
 
-Use them in the build:
+Use them in the build (`vendor/lumora-priv/keys`, picked up automatically):
 
 ```
 mkdir -p vendor/lumora-priv/keys
 cp ~/.android-certs/* vendor/lumora-priv/keys/
-echo 'PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lumora-priv/keys/releasekey' > vendor/lumora-priv/keys/keys.mk
+cat > vendor/lumora-priv/keys/keys.mk <<'EOF'
+PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lumora-priv/keys/releasekey
+PRODUCT_MAINLINE_BLUETOOTH_SEPOLICY_DEV_CERTIFICATES := vendor/lumora-priv/keys
+EOF
 ```
+
+Or keep them in a **private** repo (one branch per device) and add it to your local manifest:
+
+```xml
+<project path="vendor/lumora-priv/keys" name="<you>/<keys-repo>" remote="private" revision="refs/heads/<device>" />
+```
+
+Check: `build.prop` shows `release-keys` in `ro.build.tags`.
 
 ## Build
 
