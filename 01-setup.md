@@ -27,14 +27,14 @@ Needs a GitHub SSH key with access to Lumora-Project.
 
 ```
 mkdir ~/lumora && cd ~/lumora
-repo init -u ssh://git@github.com/Lumora-Project/android.git -b 17.2 --git-lfs
+repo init -u ssh://git@github.com/Lumora-Project/android.git -b 17 --git-lfs
 repo sync -c -j8 --force-sync --no-clone-bundle --no-tags
 ```
 
 Vanilla only (no access to the GApps LFS storage):
 
 ```
-repo init -u ssh://git@github.com/Lumora-Project/android.git -b 17.2 --git-lfs -g default,-gms
+repo init -u ssh://git@github.com/Lumora-Project/android.git -b 17 --git-lfs -g default,-gms
 ```
 
 ## ccache

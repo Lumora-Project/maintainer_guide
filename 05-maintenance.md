@@ -2,7 +2,7 @@
 
 ## Branches
 
-- Device repos: branch `17.2` (Android 17 QPR2).
+- Device repos: branch `17` (Android 17, LineageOS 24.0). `17.2` = QPR2, later.
 - Keep LineageOS history; merge upstream, do not copy files.
 
 ## Commits
